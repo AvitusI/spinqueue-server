@@ -1,0 +1,16 @@
+[project]
+name = "spinqueue-api"
+version = "1.0.0"
+description = "Real-time DJ song-request API built with FastAPI"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
+pythonpath = ["."]
+filterwarnings = ["ignore::DeprecationWarning"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
